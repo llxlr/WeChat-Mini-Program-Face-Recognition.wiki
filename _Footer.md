@@ -1,1 +1,1 @@
-[White Album](https://white-album.top)
+`主页`: [White Album](https://white-album.top)
