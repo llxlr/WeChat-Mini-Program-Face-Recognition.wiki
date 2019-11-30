@@ -1,1 +1,1 @@
-<a src="https://white-album.top">White Album</a>
+[White Album](https://white-album.top)
